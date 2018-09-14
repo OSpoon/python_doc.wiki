@@ -1,5 +1,3 @@
-Welcome to the python_doc wiki!
-
 ## 基础语法
 
 * [字典操作](https://github.com/OSpoon/python_doc/wiki/Python%E5%AD%97%E5%85%B8Dictionary)
