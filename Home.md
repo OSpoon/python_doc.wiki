@@ -22,6 +22,7 @@ Welcome to the python_doc wiki!
 ## 数据解析
 
 ## WEB服务
+*[Flask入门文档](http://docs.jinkan.org/docs/flask/quickstart.html#)
 
 ## 数据库操作
 
