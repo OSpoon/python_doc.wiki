@@ -19,6 +19,12 @@ Welcome to the python_doc wiki!
 * [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
 * [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
 
+## WEB服务
+
+## 数据库操作
+
+## 常见操作
+
 ## Information
 
 * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
