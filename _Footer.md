@@ -1,1 +1,1 @@
-[常用功能](http://n22.online/)--[MD在线编辑](http://mahua.jser.me/)--[公众号排版](http://md.aclickall.com/)
+[常用功能](http://n22.online/)--[MD在线编辑](http://mahua.jser.me/)--[公众号排版](http://md.aclickall.com/)--[百度翻译](https://fanyi.baidu.com/translate?aldtype=16047&query=&keyfrom=baidu&smartresult=dict&lang=auto2zh#auto/zh/)
