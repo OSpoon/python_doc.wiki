@@ -16,12 +16,14 @@ Welcome to the python_doc wiki!
 
 * [Requests入门文档](http://docs.python-requests.org/zh_CN/latest/user/quickstart.html)
 * [requests-html源码](https://github.com/kennethreitz/requests-html)
+* [aiohttp入门文档](https://aiohttp.readthedocs.io/en/stable/)
 
 ## 数据解析
 
 ## WEB服务
 
 * [Flask入门文档](http://docs.jinkan.org/docs/flask/quickstart.html#)
+* [Tornado入门文档](http://www.tornadoweb.org/en/stable/)
 
 ## 数据库操作
 
