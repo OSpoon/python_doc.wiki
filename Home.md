@@ -14,7 +14,8 @@ Welcome to the python_doc wiki!
 
 ## 网络访问
 
-* [Requests](http://docs.python-requests.org/zh_CN/latest/user/quickstart.html)
+* [Requests入门文档](http://docs.python-requests.org/zh_CN/latest/user/quickstart.html)
+* [requests-html源码](https://github.com/kennethreitz/requests-html)
 
 ## 数据解析
 
