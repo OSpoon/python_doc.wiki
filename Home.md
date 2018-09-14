@@ -32,7 +32,7 @@ Welcome to the python_doc wiki!
 
 * [发布Pypi](https://github.com/OSpoon/python_doc/wiki/%E5%8F%91%E5%B8%83Pypi)
 * [COS-SDK](https://github.com/OSpoon/python_doc/wiki/COS-SDK)
-* (Headers_Raw_To_Dict)[https://github.com/OSpoon/python_doc/wiki/Headers_Raw_To_Dict]
+* [Headers-Raw-To_Dict](https://github.com/OSpoon/python_doc/wiki/Headers_Raw_To_Dict)
 * [定时任务框架APScheduler](https://github.com/OSpoon/python_doc/wiki/%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1%E6%A1%86%E6%9E%B6APScheduler)
 * [图片指定大小切割-拼接](https://github.com/OSpoon/python_doc/wiki/%E5%9B%BE%E7%89%87%E6%8C%87%E5%AE%9A%E5%A4%A7%E5%B0%8F%E5%88%87%E5%89%B2-%E6%8B%BC%E6%8E%A5)
 
