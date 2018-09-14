@@ -1,7 +1,5 @@
 Welcome to the python_doc wiki!
 
-[wiki](https://github.com/OSpoon/python_doc/wiki)
-
 ## Getting Started
 
 * [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
