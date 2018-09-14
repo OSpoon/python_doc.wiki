@@ -27,6 +27,6 @@ Welcome to the python_doc wiki!
 
 ## 常见操作
 
-## Information
+## 开发心得
 
 * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
